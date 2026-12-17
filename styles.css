@@ -885,11 +885,43 @@ h2 {
 }
 
 .web-window {
+  position: relative;
+  isolation: isolate;
   width: 270px;
   height: 168px;
   transform: rotate(-3deg);
   background: #eff0ec;
   box-shadow: 0 18px 35px rgb(39 48 53 / 16%);
+}
+
+.web-window::before,
+.web-window::after {
+  position: absolute;
+  z-index: -1;
+  border: 1px solid rgb(57 66 59 / 12%);
+  background-color: #eff0ec;
+  background-image:
+    linear-gradient(#e6e8e4, #e6e8e4),
+    linear-gradient(#48554a, #48554a),
+    linear-gradient(#c3c6bd, #c3c6bd),
+    linear-gradient(#bcc7ae, #bcc7ae);
+  background-repeat: no-repeat;
+  background-position: left top, 18px 48px, 18px 66px, right 16px top 42px;
+  background-size: 100% 25px, 42% 9px, 30% 5px, 25% 62%;
+  box-shadow: 0 12px 24px rgb(39 48 53 / 12%);
+  content: '';
+  inset: 0;
+}
+
+.web-window::before {
+  opacity: 0.72;
+  transform: translate(-17px, -12px) rotate(-6deg);
+}
+
+.web-window::after {
+  background-color: #e8ebe6;
+  opacity: 0.88;
+  transform: translate(15px, -8px) rotate(5deg);
 }
 
 .web-window-top {
