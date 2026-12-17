@@ -66,7 +66,7 @@
 
       <section class="about section-wrap section-pad" id="about">
         <div class="section-heading">
-          <p class="eyebrow">01 / A little about me</p>
+          <p class="eyebrow">01 / A LITTLE <span class="about-follow-origin">ABOUT ME</span></p>
           <h2>Curious by nature.<br><span>Developer by craft.</span></h2>
         </div>
         <div class="about-content">
@@ -81,6 +81,7 @@
             </div>
           </div>
         </div>
+        <span class="about-cursor-label" aria-hidden="true">ABOUT ME</span>
       </section>
 
       <section class="work section-pad" id="work">
@@ -95,25 +96,26 @@
 
           <div class="project-grid">
             <article class="project-card project-property">
-              <div class="project-visual visual-property" aria-hidden="true">
+              <div class="project-visual visual-property">
                 <span class="visual-kicker">FIND A PLACE</span>
-                <div class="property-house"><span></span></div>
-                <div class="property-search"><span></span><span></span></div>
+                <div class="project-gallery" role="group" aria-label="Makkan real estate app screenshots">
+                  <img src="assets/projects/makkan-home.jpg" alt="Makkan property search and filter screens" loading="lazy" decoding="async">
+                  <img src="assets/projects/makkan-profile.jpg" alt="Makkan real estate home and profile screens" loading="lazy" decoding="async">
+                </div>
                 <span class="visual-index">01</span>
               </div>
               <div class="project-meta"><span>MOBILE · FULL-STACK</span><span>01</span></div>
-              <h3>Real Estate App</h3>
-              <p>A mobile app for browsing property listings and finding the right place with search and filters. Built to make exploring homes and comparing options simple.</p>
+              <h3>Makkan Real Estate App</h3>
+              <p>A mobile app for browsing property listings, filtering homes by location and type, and managing a personal profile.</p>
               <div class="tag-list"><span>Property listings</span><span>Search &amp; filters</span><span>Flutter · Laravel</span></div>
             </article>
 
             <article class="project-card project-finance">
-              <div class="project-visual visual-finance" aria-hidden="true">
+              <div class="project-visual visual-finance">
                 <span class="visual-kicker">YOUR MONEY, CLEARER</span>
-                <div class="finance-screen">
-                  <span class="finance-caption">SAMPLE BALANCE</span>
-                  <span class="finance-balance">$ 8,240<span>.50</span></span>
-                  <span class="finance-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                <div class="project-gallery" role="group" aria-label="Finance app screenshots">
+                  <img src="assets/projects/finance-overview.jpg" alt="Finance app login and account overview" loading="lazy" decoding="async">
+                  <img src="assets/projects/finance-transactions.jpg" alt="Finance app spending statistics and money transfer screens" loading="lazy" decoding="async">
                 </div>
                 <span class="visual-index">02</span>
               </div>
@@ -156,21 +158,18 @@
             </article>
 
             <article class="project-card project-accounting">
-              <div class="project-visual visual-accounting" aria-hidden="true">
-                <span class="visual-kicker">ACCOUNTING AT A GLANCE</span>
-                <div class="accounting-window">
-                  <div class="accounting-window-top"><span></span><span></span><span></span></div>
-                  <div class="accounting-ledger">
-                    <span>INCOME</span><strong>$12,480</strong>
-                    <span>EXPENSES</span><strong>$4,260</strong>
-                  </div>
+              <div class="project-visual visual-accounting">
+                <span class="visual-kicker">PHARMACY ACCOUNTING</span>
+                <div class="project-gallery" role="group" aria-label="Desktop accounting software screenshots">
+                  <img src="assets/projects/pharmacy-alerts.png" alt="Pharmacy accounting dashboard with inventory and expiry alerts" loading="lazy" decoding="async">
+                  <img src="assets/projects/pharmacy-dashboard.png" alt="Pharmacy accounting dashboard with sales, purchases, and financial summaries" loading="lazy" decoding="async">
                 </div>
                 <span class="visual-index">05</span>
               </div>
               <div class="project-meta"><span>DESKTOP APPLICATION</span><span>05</span></div>
               <h3>Desktop Accounting Software</h3>
-              <p>A desktop accounting program for organizing financial records and managing everyday accounting tasks.</p>
-              <div class="tag-list"><span>Desktop app</span><span>Accounting</span><span>Financial records</span></div>
+              <p>A desktop accounting program for pharmacies, bringing inventory, sales, purchases, and financial summaries into one dashboard.</p>
+              <div class="tag-list"><span>Desktop app</span><span>Pharmacy accounting</span><span>Financial records</span></div>
             </article>
           </div>
         </div>
