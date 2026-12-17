@@ -99,8 +99,12 @@
               <div class="project-visual visual-property">
                 <span class="visual-kicker">FIND A PLACE</span>
                 <div class="project-gallery" role="group" aria-label="Makkan real estate app screenshots">
-                  <img src="assets/projects/makkan-home.jpg" alt="Makkan property search and filter screens" loading="lazy" decoding="async">
-                  <img src="assets/projects/makkan-profile.jpg" alt="Makkan real estate home and profile screens" loading="lazy" decoding="async">
+                  <button class="project-image-trigger" type="button" aria-label="View larger: Makkan property search and filter screens">
+                    <img src="assets/projects/makkan-home.jpg" alt="Makkan property search and filter screens" loading="lazy" decoding="async">
+                  </button>
+                  <button class="project-image-trigger" type="button" aria-label="View larger: Makkan real estate home and profile screens">
+                    <img src="assets/projects/makkan-profile.jpg" alt="Makkan real estate home and profile screens" loading="lazy" decoding="async">
+                  </button>
                 </div>
                 <span class="visual-index">01</span>
               </div>
@@ -114,8 +118,12 @@
               <div class="project-visual visual-finance">
                 <span class="visual-kicker">YOUR MONEY, CLEARER</span>
                 <div class="project-gallery" role="group" aria-label="Finance app screenshots">
-                  <img src="assets/projects/finance-overview.jpg" alt="Finance app login and account overview" loading="lazy" decoding="async">
-                  <img src="assets/projects/finance-transactions.jpg" alt="Finance app spending statistics and money transfer screens" loading="lazy" decoding="async">
+                  <button class="project-image-trigger" type="button" aria-label="View larger: Finance app login and account overview">
+                    <img src="assets/projects/finance-overview.jpg" alt="Finance app login and account overview" loading="lazy" decoding="async">
+                  </button>
+                  <button class="project-image-trigger" type="button" aria-label="View larger: Finance app spending statistics and money transfer screens">
+                    <img src="assets/projects/finance-transactions.jpg" alt="Finance app spending statistics and money transfer screens" loading="lazy" decoding="async">
+                  </button>
                 </div>
                 <span class="visual-index">02</span>
               </div>
@@ -161,8 +169,12 @@
               <div class="project-visual visual-accounting">
                 <span class="visual-kicker">PHARMACY ACCOUNTING</span>
                 <div class="project-gallery" role="group" aria-label="Desktop accounting software screenshots">
-                  <img src="assets/projects/pharmacy-alerts.png" alt="Pharmacy accounting dashboard with inventory and expiry alerts" loading="lazy" decoding="async">
-                  <img src="assets/projects/pharmacy-dashboard.png" alt="Pharmacy accounting dashboard with sales, purchases, and financial summaries" loading="lazy" decoding="async">
+                  <button class="project-image-trigger" type="button" aria-label="View larger: Pharmacy accounting dashboard with inventory and expiry alerts">
+                    <img src="assets/projects/pharmacy-alerts.png" alt="Pharmacy accounting dashboard with inventory and expiry alerts" loading="lazy" decoding="async">
+                  </button>
+                  <button class="project-image-trigger" type="button" aria-label="View larger: Pharmacy accounting dashboard with sales, purchases, and financial summaries">
+                    <img src="assets/projects/pharmacy-dashboard.png" alt="Pharmacy accounting dashboard with sales, purchases, and financial summaries" loading="lazy" decoding="async">
+                  </button>
                 </div>
                 <span class="visual-index">05</span>
               </div>
@@ -212,9 +224,49 @@
             <p class="eyebrow">04 / What I work with</p>
             <h2>Tools for turning<br><span>ideas into impact.</span></h2>
           </div>
-          <div class="skills-list">
-            <span>Flutter</span><span>React</span><span>Laravel</span><span>API Integration</span>
-            <span>Mobile Development</span><span>Web Development</span><span>Git & GitHub</span><span>Problem Solving</span>
+          <div class="workflow" data-active-step="1">
+            <div class="workflow-steps" role="group" aria-label="Project development stages">
+              <span class="workflow-track" aria-hidden="true"></span>
+              <button class="workflow-step is-active" type="button" aria-pressed="true"
+                data-title="Start with the why."
+                data-description="Understand the problem, explore possible solutions, and shape the right direction before building."
+                data-tools="Problem Solving|API Integration">
+                <span class="workflow-node">01</span>
+                <span class="workflow-step-label">Idea</span>
+              </button>
+              <button class="workflow-step" type="button" aria-pressed="false"
+                data-title="Make it feel clear."
+                data-description="Plan a focused experience and make sure the product works naturally across the devices people use."
+                data-tools="Mobile Development|Web Development">
+                <span class="workflow-node">02</span>
+                <span class="workflow-step-label">Design</span>
+              </button>
+              <button class="workflow-step" type="button" aria-pressed="false"
+                data-title="Bring it to life."
+                data-description="Build the interface and the systems behind it, connecting the pieces into a working product."
+                data-tools="Flutter|React|Laravel|API Integration">
+                <span class="workflow-node">03</span>
+                <span class="workflow-step-label">Build</span>
+              </button>
+              <button class="workflow-step" type="button" aria-pressed="false"
+                data-title="Get it ready to ship."
+                data-description="Test the details, keep the work organized, and prepare a reliable experience for real users."
+                data-tools="Git & GitHub|Problem Solving">
+                <span class="workflow-node">04</span>
+                <span class="workflow-step-label">Ship</span>
+              </button>
+            </div>
+            <div class="workflow-panel" aria-live="polite" aria-atomic="true">
+              <div class="workflow-panel-heading">
+                <span class="workflow-overline">01 / THE IDEA</span>
+                <span class="workflow-spark" aria-hidden="true">✳</span>
+              </div>
+              <h3 class="workflow-title">Start with the why.</h3>
+              <p class="workflow-description">Understand the problem, explore possible solutions, and shape the right direction before building.</p>
+              <div class="workflow-tools" aria-label="Skills used in this stage">
+                <span>Problem Solving</span><span>API Integration</span>
+              </div>
+            </div>
           </div>
           <div class="language-row">
             <span class="card-overline">LANGUAGES</span>
@@ -224,6 +276,33 @@
       </section>
 
       <section class="contact section-wrap section-pad" id="contact">
+        <div class="build-loop" aria-hidden="true">
+          <div class="build-window">
+            <div class="build-window-top">
+              <span class="build-window-dot"></span>
+              <span class="build-window-dot"></span>
+              <span class="build-window-dot"></span>
+              <span class="build-window-address"></span>
+              <span class="build-window-spinner"></span>
+            </div>
+            <div class="build-window-body">
+              <div class="build-sidebar"><i></i><i></i><i></i><i></i></div>
+              <div class="build-canvas">
+                <i class="build-piece build-heading"></i>
+                <div class="build-hero">
+                  <i class="build-piece build-hero-line"></i>
+                  <i class="build-piece build-hero-line short"></i>
+                  <i class="build-piece build-hero-button"></i>
+                </div>
+                <div class="build-cards">
+                  <i class="build-piece"></i>
+                  <i class="build-piece"></i>
+                  <i class="build-piece"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
         <p class="eyebrow">05 / Have a project in mind?</p>
         <h2>Let's make<br><span>it happen.</span></h2>
         <p class="contact-intro">I'm open to new opportunities, collaborations, and interesting problems to solve.</p>
@@ -241,5 +320,9 @@
       <a href="#home">Back to top ↑</a>
       <span class="copyright">© <span id="current-year">2026</span></span>
     </footer>
+    <dialog class="project-lightbox" id="project-lightbox" aria-label="Project image preview">
+      <button class="project-lightbox-close" type="button" aria-label="Close image preview">×</button>
+      <img class="project-lightbox-image" alt="">
+    </dialog>
   </body>
 </html>

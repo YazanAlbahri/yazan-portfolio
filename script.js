@@ -5,9 +5,57 @@ const aboutSection = document.querySelector('.about');
 const aboutEyebrow = aboutSection?.querySelector('.about-follow-origin');
 const aboutCursorLabel = aboutSection?.querySelector('.about-cursor-label');
 const projectCards = document.querySelectorAll('.project-card');
+const projectLightbox = document.querySelector('#project-lightbox');
+const projectLightboxImage = projectLightbox?.querySelector('.project-lightbox-image');
+const projectLightboxClose = projectLightbox?.querySelector('.project-lightbox-close');
+const workflow = document.querySelector('.workflow');
+const workflowSteps = workflow?.querySelectorAll('.workflow-step');
+const workflowOverline = workflow?.querySelector('.workflow-overline');
+const workflowTitle = workflow?.querySelector('.workflow-title');
+const workflowDescription = workflow?.querySelector('.workflow-description');
+const workflowTools = workflow?.querySelector('.workflow-tools');
 
 if (currentYear) {
   currentYear.textContent = new Date().getFullYear();
+}
+
+if (
+  workflow instanceof HTMLElement &&
+  workflowSteps &&
+  workflowOverline instanceof HTMLElement &&
+  workflowTitle instanceof HTMLElement &&
+  workflowDescription instanceof HTMLElement &&
+  workflowTools instanceof HTMLElement
+) {
+  workflowSteps.forEach((step, index) => {
+    step.addEventListener('click', () => {
+      workflowSteps.forEach((item) => {
+        const isActive = item === step;
+        item.classList.toggle('is-active', isActive);
+        item.setAttribute('aria-pressed', String(isActive));
+      });
+
+      workflow.dataset.activeStep = String(index + 1);
+      workflowOverline.textContent = `${String(index + 1).padStart(2, '0')} / THE ${step.querySelector('.workflow-step-label')?.textContent?.toUpperCase() ?? ''}`;
+      workflowTitle.textContent = step.dataset.title ?? '';
+      workflowDescription.textContent = step.dataset.description ?? '';
+      workflowTools.replaceChildren(
+        ...(step.dataset.tools ?? '').split('|').filter(Boolean).map((tool) => {
+          const tag = document.createElement('span');
+          tag.textContent = tool;
+          return tag;
+        })
+      );
+      workflowTools.setAttribute(
+        'aria-label',
+        `Skills used in the ${step.querySelector('.workflow-step-label')?.textContent ?? ''} stage`
+      );
+
+      workflow.classList.remove('is-changing');
+      void workflow.offsetWidth;
+      workflow.classList.add('is-changing');
+    });
+  });
 }
 
 if ('IntersectionObserver' in window && projectCards.length > 0) {
@@ -23,6 +71,33 @@ if ('IntersectionObserver' in window && projectCards.length > 0) {
   }, { threshold: 0.16 });
 
   projectCards.forEach((card) => projectObserver.observe(card));
+}
+
+if (
+  projectLightbox instanceof HTMLDialogElement &&
+  projectLightboxImage instanceof HTMLImageElement &&
+  projectLightboxClose instanceof HTMLButtonElement
+) {
+  document.querySelectorAll('.project-image-trigger').forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      const image = trigger.querySelector('img');
+
+      if (!image) {
+        return;
+      }
+
+      projectLightboxImage.src = image.currentSrc || image.src;
+      projectLightboxImage.alt = image.alt;
+      projectLightbox.showModal();
+    });
+  });
+
+  projectLightboxClose.addEventListener('click', () => projectLightbox.close());
+  projectLightbox.addEventListener('click', (event) => {
+    if (event.target === projectLightbox) {
+      projectLightbox.close();
+    }
+  });
 }
 
 if (menuToggle && siteNav) {
